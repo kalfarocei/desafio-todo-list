@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Lista de Tareas</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/index.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Lista de Tareas</h1>
+  <hr>
+
+  <label for="inputTarea">Nueva tarea</label>
+
+  <div class="input-group">
+    <input id="inputTarea" type="text">
+    <button id="btnAgregar">Agregar</button>
+  </div>
+
+  <div class="bottom">
+    <div class="stats">
+      <p>Total: <strong id="total">0</strong></p>
+      <p>Realizadas: <strong id="realizadas">0</strong></p>
+    </div>
+
+    <div class="table">
+      <div class="table-header">
+        <span>ID</span>
+        <span>Tarea</span>
+      </div>
+
+      <ul id="listaTareas"></ul>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
